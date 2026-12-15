@@ -43,7 +43,7 @@ calendarUrl.search = new URLSearchParams({
   action: 'TEMPLATE',
   text: 'Gender Reveal Celebration - Akshara & Ashish',
   dates: '20261220T110000/20261220T140000',
-  details: 'Please arrive on time - fun games start at 11:00 AM, followed by lunch. Join us for a special gender reveal celebration with Akshara & Ashish!',
+  details: 'Please arrive on time—fun games start at 11:00 AM, followed by lunch. Join us for a special gender reveal celebration with Akshara & Ashish!',
   location: venue,
 }).toString();
 const directionsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(venue)}`;
@@ -74,7 +74,7 @@ export default function GenderRevealInvite() {
   useEffect(() => {
     const timer = window.setInterval(() => setTimeLeft(getTimeLeft()), 1000);
     const originalTitle = document.title;
-    document.title = 'Gender Reveal Celebration | Akshara & Ashish';
+    document.title = "Akshara & Ashish's Gender Reveal Invitation";
     return () => {
       window.clearInterval(timer);
       document.title = originalTitle;
@@ -138,8 +138,8 @@ export default function GenderRevealInvite() {
         </div>
         <p className="invite-kicker text-xs font-bold uppercase tracking-[0.25em]">With love, we invite you to celebrate</p>
         <h1 className="invite-title mt-3 text-4xl font-extrabold leading-tight sm:text-6xl">
-          Gender Reveal
-          <span className="invite-script mt-1 block text-3xl font-normal sm:text-4xl">Celebration</span>
+          Akshara &amp; Ashish's
+          <span className="invite-script mt-1 block text-3xl font-normal sm:text-4xl">Gender Reveal Invitation</span>
         </h1>
         <p className="mx-auto mt-5 max-w-xl text-sm leading-7 text-slate-600 sm:text-base">
           A little bundle of joy is on the way! Join us as we discover whether a sweet baby boy or a beautiful baby girl is joining our family.
@@ -183,7 +183,7 @@ export default function GenderRevealInvite() {
             <div>
               <p className="invite-meta">Time</p>
               <p className="font-semibold">11:00 AM – 2:00 PM</p>
-              <p className="mt-1 max-w-sm text-sm leading-5 text-slate-300">Please arrive on time - fun games start at 11:00 AM, followed by lunch.</p>
+              <p className="mt-1 max-w-sm text-sm leading-5 text-slate-300">Please arrive on time—fun games start at 11:00 AM, followed by lunch.</p>
             </div>
           </div>
           <div className="flex items-start gap-3">
@@ -218,14 +218,14 @@ export default function GenderRevealInvite() {
             {guess === 'girl' && <span className="invite-vote-check"><Sparkles className="h-3.5 w-3.5" /><Check className="h-4 w-4" /> Your pick!<Sparkles className="h-3.5 w-3.5" /></span>}
           </button>
         </div>
-        <p className="mt-4 text-xs text-slate-500" aria-live="polite">{guess ? `You picked Team ${guess === 'girl' ? 'Girl' : 'Boy'} — see you there!` : 'Just-for-fun predictions; your choice stays on this page.'}</p>
+        <p className="mt-4 text-xs text-slate-500" aria-live="polite">{guess ? `You picked Team ${guess === 'girl' ? 'Girl' : 'Boy'} — see you there!` : 'These predictions are just for fun, and your choice stays on this page.'}</p>
       </section>
 
       <section className="invite-card mx-auto mt-6 max-w-xl rounded-3xl border p-6 shadow-sm sm:p-8">
         <div className="text-center">
           <p className="invite-dress-pill inline-block rounded-full px-4 py-2 text-[0.68rem] font-bold uppercase tracking-wider">✨ Dress code: Pick your team! ✨</p>
           <p className="mx-auto mt-3 max-w-md text-sm leading-6 text-slate-600">
-            Mom and Dad-to-be will be dressed in <strong className="text-slate-800">shades of white</strong>. Pick your team’s color blue or pink in soft, dreamy pastels!
+            The parents-to-be will be dressed in <strong className="text-slate-800">shades of white</strong>. Choose your team’s color—blue or pink—in soft, dreamy pastels!
           </p>
         </div>
         <div className="mt-5 grid gap-3 sm:grid-cols-2">
@@ -240,7 +240,7 @@ export default function GenderRevealInvite() {
 
       <footer className="mx-auto mt-9 max-w-xl px-5 text-center">
         <Heart className="invite-footer-heart mx-auto h-5 w-5" fill="currentColor" />
-        <p className="mx-auto mt-3 max-w-md text-sm font-semibold leading-6 text-slate-700">Come dressed in your team colors, bring your best baby predictions, and get ready for a joyful celebration!</p>
+        <p className="mx-auto mt-3 max-w-md text-sm font-semibold leading-6 text-slate-700">Come dressed in your team colors, bring your best guess, and get ready for a joyful celebration!</p>
         <p className="mt-3 text-xs text-slate-500">We can’t wait to celebrate this special moment with you.</p>
         <p className="mt-4 text-sm text-slate-500">With love,</p>
         <p className="invite-signoff mt-1 text-2xl font-semibold sm:text-3xl">Akshara &amp; Ashish</p>
