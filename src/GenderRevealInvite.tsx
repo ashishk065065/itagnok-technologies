@@ -139,7 +139,7 @@ export default function GenderRevealInvite() {
         <p className="invite-kicker text-xs font-bold uppercase tracking-[0.25em]">With love, we invite you to celebrate</p>
         <h1 className="invite-title mt-3 text-4xl font-extrabold leading-tight sm:text-6xl">
           Akshara &amp; Ashish's
-          <span className="invite-script mt-1 block text-3xl font-normal sm:text-4xl">Gender Reveal Invitation</span>
+          <span className="invite-script mt-1 block text-3xl font-normal sm:text-4xl">Gender Reveal Celebration</span>
         </h1>
         <p className="mx-auto mt-5 max-w-xl text-sm leading-7 text-slate-600 sm:text-base">
           A little bundle of joy is on the way! Join us as we discover whether a sweet baby boy or a beautiful baby girl is joining our family.
